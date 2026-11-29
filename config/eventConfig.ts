@@ -171,8 +171,8 @@ export function createInitialTicketCategories(): TicketCategory[] {
       id: 'couple-entry',
       name: 'Couple Entry',
       description:
-        'Official Couple Entry pass for Jingle Bell Rock 1.0 at JVPD Grounds, Mumbai — valid for two guests (Music · Dance · Food).',
-      priceInr: 2500,
+        '1000/- is cover charge, redeemable at venue',
+      priceInr: 3000,
       isPlaceholderPrice: false,
       totalInventory: 1250,
       soldCount: 0,
