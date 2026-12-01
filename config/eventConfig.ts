@@ -17,7 +17,7 @@ export const DEFAULT_EVENT_PLACEHOLDERS = {
   BROCHURE_PDF_URL: '/assets/aistudio/brochure_2.0__2__7ba589a7.pdf',
   EVENT_CONTACT: '+91 98197 25522',
   EVENT_EMAIL: 'eventsforever79@gmail.com',
-  EVENT_INSTAGRAM: 'https://www.instagram.com/event.s.forever?knvt=MWc5MTBnb2Fncmo3bw==',
+  EVENT_INSTAGRAM: 'https://www.instagram.com/event.s.forever/',
   EVENT_LOGO: '/assets/aistudio/WhatsApp_Image_2026-11-23_at_2.07.47_PM_d90ea478.jpeg',
   COUNTDOWN_ISO: '2026-12-25T19:30:00+05:30',
   TIMEZONE: 'Asia/Kolkata',
