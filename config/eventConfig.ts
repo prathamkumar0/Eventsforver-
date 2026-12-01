@@ -201,7 +201,7 @@ export const EVENT_FAQS = [
   },
   {
     q: 'What is included in the Couple Entry ticket?',
-    a: 'Each Couple Entry pass (₹2,500) grants entry for two guests via Main Gate or Gate 2 with access to the Main Stage live bands, Geodesic DJ Stage Dome, Central Dance Floor, general seating, and bar & food counters.',
+    a: 'Each Couple Entry pass (₹3,000) grants entry for two guests via Main Gate or Gate 2 with access to the Main Stage live bands, Geodesic DJ Stage Dome, Central Dance Floor, general seating, and bar & food counters.',
   },
   {
     q: 'How can I book tickets and receive my passes?',
